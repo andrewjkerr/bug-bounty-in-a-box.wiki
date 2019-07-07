@@ -8,6 +8,7 @@ If you're curious on how to run the Bug Bounty in a Box (BBB) in production, her
 1. **Install nginx**: This varies by your operating system but it's _probably_ `sudo apt install nginx`.
 1. **Install docker**: Again, this varies by your operating system but here's a guide for Ubuntu: https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-18-04
 1. **Clone the BBB repo & update your configuration**: This is covered in [the README](https://github.com/andrewjkerr/bug-bounty-in-a-box#running-quickstart)!
+1. **Switch to the `docker` user**: Since `docker` normally runs as `root` and that's pretty dangerous, you should use a `docker` user to run the docker container instead! You'll want to make sure that that user has access to read the app files & config file and read/write access to the logs directory.
 1. **Build & run the BBB docker container**: This is also covered in [the README](https://github.com/andrewjkerr/bug-bounty-in-a-box#whale-docker-quickstart)! Make sure that you're passing in a valid config file and a valid log directory!
 1. **Configure nginx as a reverse proxy to `localhost:4567`**: Edit `/etc/nginx/sites-enabled/default` (you'll need `sudo`!) to have a config to match https://gist.github.com/andrewjkerr/3c5dca6545d8e6f1a437a0d1ca74cdcb.
 1. **Generate a TLS certificate with certbot**: This _definitely_ varies by your operating system but, if you're on Ubuntu like me, follow this guide: https://www.digitalocean.com/community/tutorials/how-to-secure-nginx-with-let-s-encrypt-on-ubuntu-18-04
