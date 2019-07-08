@@ -1,0 +1,1 @@
+Welcome to the Bug Bounty in a Box Wiki! If there is any documentation that is either missing, incomplete, or confusing, please feel free to [open an issue](https://github.com/andrewjkerr/bug-bounty-in-a-box/issues/new)!
