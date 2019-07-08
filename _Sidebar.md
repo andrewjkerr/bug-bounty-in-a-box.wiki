@@ -1,5 +1,3 @@
-Welcome to the Bug Bounty in a Box (BBB) Wiki!
-
 * [Home](https://github.com/andrewjkerr/bug-bounty-in-a-box/wiki)
 * READMEs
     * [README](https://github.com/andrewjkerr/bug-bounty-in-a-box/blob/master/README.md)
